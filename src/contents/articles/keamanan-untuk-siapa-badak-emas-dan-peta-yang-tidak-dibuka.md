@@ -2,7 +2,7 @@
 title: "Keamanan untuk Siapa? Badak, Emas, dan Peta yang Tidak Dibuka"
 description: "Esai argumentatif-filosofis mengkritik wacana pemindahan badak Jawa: apakah demi keamanan spesies, atau keamanan lahan untuk ekspansi tambang? Transparansi peta konsesi jadi uji nyata."
 publishedDate: November 29, 2026
-poster: /articles/keamanan-untuk-siapa-badak-emas-dan-peta-yang-tidak-dibuka/cover.webp
+poster: /articles/keamanan-untuk-siapa-badak-emas-dan-peta-yang-tidak-dibuka/cover.jpg
 ---
 
 # Keamanan untuk Siapa? Badak, Emas, dan Peta yang Tidak Dibuka
@@ -78,3 +78,7 @@ Kembali ke Kokap. Penambang itu masih mengayak. Badak itu masih di Ujung Kulon. 
 Dan wacana, seperti emas, kalau tidak dibuka, akan terus dicurigai.
 
 ---
+
+---
+
+**Kredit Gambar:** J. Wolf, Javan Rhinoceros (Rhinoceros sondaicus), 1911 Encyclopaedia Britannica, via Wikimedia Commons, Public Domain. https://commons.wikimedia.org/wiki/File:Britannica_Javan_Rhinoceros.jpg
