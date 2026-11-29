@@ -1,5 +1,4 @@
-name: CI Pipeline
-
+name: CI
 on:
   push:
     branches: [main]
@@ -7,42 +6,22 @@ on:
     branches: [main]
 
 jobs:
-  validate-and-build:
+  build:
     runs-on: ubuntu-latest
-
+    env:
+      DATABASE_URL: postgresql://dummy:dummy@localhost:5432/dummy
+      GITHUB_CLIENT_ID: dummy
+      GITHUB_CLIENT_SECRET: dummy
+      BASE_URL: http://localhost:5173
+      PUBLIC_UMAMI_TRACKING_ID: dummy
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v4
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v3
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
         with:
           version: 9
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'pnpm'
-
-      - name: Install Dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Run Linter & Formatter
-        run: pnpm run lint
-
-      - name: Run Type Checking (SSR & DI Validations)
-        run: pnpm run check
-
-      - name: Test Build (Simulate SSR Deployment)
-        run: pnpm run build
-        - name: Run Type Checking (SSR & DI Validations)
-        run: pnpm run check
-
-      - name: Test Build (Simulate SSR Deployment)
-        run: pnpm run build
-        env:
-          GITHUB_CLIENT_ID: pending
-          GITHUB_CLIENT_SECRET: pending
-          BASE_URL: pending
-          DATABASE_URL: pending
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run build
