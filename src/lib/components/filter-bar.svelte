@@ -1,14 +1,13 @@
 <script lang="ts">
   import { browser } from '$app/environment';
   import { onMount } from 'svelte';
+  import type { Snippet } from 'svelte';
   import { TOPICS, FORMATS, subtopicsOf } from '$lib/taxonomy';
   import type { ContentMeta } from '$lib/types';
   import { filterContent } from '$lib/content';
 
-  let { items, showType = false }: { items: ContentMeta[]; showType?: boolean } = $props();
+  let { items, showType = false, children }: { items: ContentMeta[]; showType?: boolean; children?: Snippet<[ContentMeta[]]> } = $props();
 
-  // SSR: mulai kosong, jangan baca page.url.searchParams di sini
-  // Prerender akan gagal kalau baca searchParams di server
   let query = $state('');
   let topic = $state('');
   let subtopic = $state('');
@@ -17,7 +16,6 @@
   let sort = $state<'newest' | 'oldest' | 'shortest'>('newest');
   let hydrated = $state(false);
 
-  // Baru baca URL setelah di browser
   onMount(() => {
     const p = new URLSearchParams(window.location.search);
     query = p.get('query') ?? '';
@@ -36,7 +34,6 @@
     query = ''; topic = ''; subtopic = ''; format = ''; type = ''; sort = 'newest';
   }
 
-  // Tulis balik ke URL, hanya setelah hydrated dan hanya di browser
   $effect(() => {
     if (!browser || !hydrated) return;
     const p = new URLSearchParams();
@@ -102,18 +99,22 @@
     <button onclick={reset}>Reset filter</button>
   </div>
 
-  <div class="results">
-    {#each filtered as item}
-      <a href={item.type === 'article' ? `/articles/${item.slug}` : item.type === 'book' ? `/library/${item.slug}` : `/projects/${item.slug}`}>
-        <h3>{item.title}</h3>
-        <p>{item.description}</p>
-        <small>{item.topic} / {item.subtopic || '-'} / {item.format} • {item.readingTime} mnt • {item.publishedDate}</small>
-      </a>
-    {/each}
-    {#if filtered.length === 0}
-      <p>Tidak ada hasil. Coba reset filter.</p>
-    {/if}
-  </div>
+  {#if children}
+    {@render children(filtered)}
+  {:else}
+    <div class="results">
+      {#each filtered as item}
+        <a href={item.type === 'article' ? `/articles/${item.slug}` : item.type === 'book' ? `/library/${item.slug}` : `/projects/${item.slug}`}>
+          <h3>{item.title}</h3>
+          <p>{item.description}</p>
+          <small>{item.topic} / {item.subtopic || '-'} / {item.format} • {item.readingTime} mnt • {item.publishedDate}</small>
+        </a>
+      {/each}
+      {#if filtered.length === 0}
+        <p>Tidak ada hasil. Coba reset filter.</p>
+      {/if}
+    </div>
+  {/if}
 </div>
 
 <style>
