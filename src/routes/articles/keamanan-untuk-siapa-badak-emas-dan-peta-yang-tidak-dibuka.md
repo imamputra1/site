@@ -1,11 +1,11 @@
 ---
-title: 'Keamanan untuk Siapa? Badak, Emas, dan Peta yang Tidak Dibuka'
+title: 'Kalau Badak Dipindah Atas Nama Keamanan, Sebenarnya Siapa yang Sedang Diamankan?'
 description: 'Esai investigatif mengkritik wacana pemindahan badak Jawa: apakah demi keamanan spesies, atau keamanan lahan untuk ekspansi tambang? Transparansi peta konsesi jadi uji nyata.'
 publishedDate: November 30, 2026
 poster: /articles/keamanan-untuk-siapa-badak-emas-dan-peta-yang-tidak-dibuka/cover.jpg
 ---
 
-# Keamanan untuk Siapa? Badak, Emas, dan Peta yang Tidak Dibuka
+# Kalau Badak Dipindah Atas Nama Keamanan, Sebenarnya Siapa yang Sedang Diamankan?
 
 Di Kokap, Kulon Progo, seorang penambang mengayak tanah di dalam gelondong. Tangannya hitam, airnya keruh. Di dalam gelondong itu ada merkuri yang dipakai untuk menangkap emas. Kadarnya kecil, sangat kecil. Tapi cukup untuk membuat dia datang lagi besok pagi.
 
