@@ -3,6 +3,9 @@ title: Generate Dynamic Open Graph with Nextjs 14
 description: One powerful way to enhance your website's shareability on social media platforms is by implementing dynamic Open Graph meta tags. In this guide, we'll delve into how you can achieve this seamlessly with Next.js, empowering your site to stand out in the crowded digital space.
 publishedDate: November 30, 2023
 poster: /articles/opengraph-image.png
+topic: teknologi
+subtopic: software
+format: panduan
 ---
 
 One powerful way to enhance your website's shareability on social media platforms is by implementing dynamic Open Graph meta tags. In this comprehensive guide, we'll delve into how you can seamlessly achieve this with Next.js 14, empowering your site to stand out in the crowded digital space.

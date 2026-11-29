@@ -3,6 +3,9 @@ title: How to Create a Reusable Active Link Component in Next.js App Router
 description: Enhance your Next.js application's navigation experience with a reusable active link component. This step-by-step guide will teach you how to implement an active link component that visually highlights the current page, improving user orientation and overall usability.
 publishedDate: March 17, 2024
 poster: /articles/activelink-nextjs/preview.gif
+topic: teknologi
+subtopic: software
+format: panduan
 ---
 
 Providing a seamless and intuitive navigation experience is crucial for building engaging web applications. One way to achieve this is by implementing an active link component that visually highlights the current page, helping users effortlessly track their location within the application. In this tutorial, we'll dive into creating a reusable active link component for a Next.js application, enhancing overall usability and user experience.
