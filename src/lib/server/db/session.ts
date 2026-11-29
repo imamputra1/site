@@ -11,8 +11,10 @@ const BASE32_ALPHABET = 'abcdefghijklmnopqrstuvwxyz234567';
 
 /**
  * Validates a session token.
+ * DB opsional: kalau db null (DATABASE_URL tidak ada), anggap tidak login.
  */
 export async function validateSessionToken(token: string) {
+	if (!db) return { session: null, user: null };
 	const sessionId = await sha256Hex(new TextEncoder().encode(token));
 
 	return await db.transaction(async (tx) => {
@@ -42,6 +44,7 @@ export async function validateSessionToken(token: string) {
  * Invalidates a session by ID.
  */
 export async function invalidateSession(sessionId: string) {
+	if (!db) return;
 	await db.delete(table.session).where(eq(table.session.id, sessionId));
 }
 
@@ -49,6 +52,7 @@ export async function invalidateSession(sessionId: string) {
  * Invalidates all sessions for a user.
  */
 export async function invalidateUserSessions(userId: number) {
+	if (!db) return;
 	await db.delete(table.session).where(eq(table.session.userId, userId));
 }
 
@@ -80,6 +84,7 @@ export function generateSessionToken(): string {
  * Creates a new session.
  */
 export async function createSession(token: string, userId: number) {
+	if (!db) throw new Error('DATABASE_URL is not set, cannot create session');
 	const sessionId = await sha256Hex(new TextEncoder().encode(token));
 	const [session] = await db
 		.insert(table.session)

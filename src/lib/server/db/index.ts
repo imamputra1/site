@@ -1,9 +1,10 @@
 import postgres from 'postgres';
 import { drizzle } from 'drizzle-orm/postgres-js';
 import * as schema from './schema';
-import { DATABASE_URL } from '$env/static/private';
+import { env } from '$env/dynamic/private';
 
-if (!DATABASE_URL) throw new Error('DATABASE_URL is not set');
-
-const client = postgres(DATABASE_URL, { prepare: false });
-export const db = drizzle(client, { schema });
+// DB opsional: site harus tetap jalan tanpa DB (guestbook belum live)
+// Kalau DATABASE_URL tidak ada, db = null, session dianggap tidak ada
+const url = env.DATABASE_URL;
+export const db = url ? drizzle(postgres(url, { prepare: false }), { schema }) : null;
+export const hasDb = !!url;

@@ -29,7 +29,16 @@ const authHandle: Handle = async ({ event, resolve }) => {
 		return resolve(event);
 	}
 
-	const { session, user } = await validateSessionToken(token);
+	let session = null;
+	let user = null;
+	try {
+		const result = await validateSessionToken(token);
+		session = result.session;
+		user = result.user;
+	} catch {
+		session = null;
+		user = null;
+	}
 
 	if (session !== null) setSessionTokenCookie(event, token, session.expiresAt);
 	else deleteSessionTokenCookie(event);
