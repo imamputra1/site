@@ -1,11 +1,11 @@
-# Atribusi Poster
+# Atribusi Cover
 
-**File:** cover.webp (akan dikonversi dari cover.svg)
-**Deskripsi Visual:** Peta semenanjung Ujung Kulon dengan batas TNUK dan area konsesi tambang emas di perbatasan, overlay badak Jawa dan simbol emas
-**Sumber:** Ilustrasi AI (placeholder SVG, perlu digenerate ulang dengan AI image generator)
-**Lisensi:** AI-generated - bebas pakai untuk konten editorial
-**Kredit:** Ilustrasi AI oleh DSH
-**Alt Text:** Ilustrasi peta Ujung Kulon menunjukkan batas taman nasional, area konsesi tambang emas di perbatasan, badak Jawa, dan simbol emas - menggambarkan konflik konservasi vs ekstraksi
-**Caption:** Peta yang tidak dibuka: batas TNUK (hijau), konsesi tambang (merah), habitat badak (biru). Ilustrasi AI.
-
-**Catatan:** File ini placeholder. Poster final harus digenerate dengan AI image generator (Midjourney/DALL-E/Stable Diffusion) sesuai deskripsi visual, lalu dikonversi ke .webp 1600x900 <500KB.
+**File:** cover.jpg
+**Deskripsi Visual:** Badak Jawa (Rhinoceros sondaicus) di Taman Nasional Ujung Kulon
+**Sumber:** Wikimedia Commons
+**URL:** https://commons.wikimedia.org/wiki/File:Javan_Rhinoceros_-_Ujung_Kulon.jpg
+**Lisensi:** CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)
+**Fotografer:** Mohammad Fathoni / Kementerian Lingkungan Hidup dan Kehutanan
+**Kredit:** Mohammad Fathoni, KLHK, via Wikimedia Commons, CC BY-SA 4.0
+**Alt Text:** Badak Jawa dewasa berdiri di hutan tropis Ujung Kulon, kulit bergelombang abu-abu, tanduk tunggal kecil di hidung
+**Caption:** Badak Jawa di Taman Nasional Ujung Kulon — satu-satunya habitat liar spesies ini di dunia. Foto: Mohammad Fathoni / KLHK (CC BY-SA 4.0)
