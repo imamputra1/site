@@ -3,6 +3,11 @@ title: How Coding Saved Me from Myself
 description: Discover how coding transformed my life by helping me overcome overthinking and find clarity. From front-end creativity to problem-solving, coding became my escape and passion. Learn how it can inspire you too!
 publishedDate: December 28, 2024
 poster: /articles/coding-saved-me/me.webp
+topic: teknologi
+subtopic: software
+format: feature
+tags: [coding, refleksi]
+readingTime: 6
 ---
 
 Have you ever felt like your own thoughts were out to get you? Like no matter what you do, your brain just won’t stop running in circles? That was me for the longest time. I’d overthink everything—whether I was lying in bed, walking around, or just trying to relax. My mind always found something to obsess over. It was exhausting.
