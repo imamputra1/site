@@ -4,27 +4,36 @@ export const navbarMenu = [
 		href: '/',
 		key: 'h'
 	},
+	{
+		title: 'library',
+		href: '/library',
+		key: 'l'
+	},
+	{
+		title: 'archive',
+		href: '/archive',
+		key: 'c'
+	},
 	//{
-	//title: 'videos',
-	//href: '/videos',
-	//key: 'v'
+		//title: 'articles',
+		//href: '/articles',
+		//key: 'r'
 	//},
 	//{
-	//title: 'articles',
-	//href: '/articles',
-	//key: 'r'
-	//},
-
-	//{
-	//title: 'projects',
-	//href: '/projects',
-	//key: 'p'
+		//title: 'projects',
+		//href: '/projects',
+		//key: 'p'
 	//},
 	{
 		title: 'abouts',
 		href: '/abouts/work',
 		key: 'a'
 	}
+	//{
+	//title: 'videos',
+	//href: '/videos',
+	//key: 'v'
+	//},
 	//{
 	//title: 'guest-book',
 	//href: '/guest-book',

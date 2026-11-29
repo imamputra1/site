@@ -5,12 +5,12 @@
  * extracts their filenames as slugs, and returns an array of route parameter objects.
  *
  * @param contentType - The type of content to generate entries for.
- * Must be one of `'abouts'`, `'articles'`, or `'projects'`.
+ * Must be one of `'abouts'`, `'articles'`, `'projects'`, or `'library'`.
  *
  * @returns An array of objects in the form `{ slug: string }`,
  * where each slug is derived from a markdown file name.
  */
-export function generateEntries(contentType: 'abouts' | 'articles' | 'projects') {
+export function generateEntries(contentType: 'abouts' | 'articles' | 'projects' | 'library') {
 	let data = null;
 
 	// import.meta.glob() does not work with variables
@@ -24,6 +24,9 @@ export function generateEntries(contentType: 'abouts' | 'articles' | 'projects')
 			break;
 		case 'projects':
 			data = Object.keys(import.meta.glob('/src/contents/projects/*.md', { eager: true }));
+			break;
+		case 'library':
+			data = Object.keys(import.meta.glob('/src/contents/library/*.md', { eager: true }));
 			break;
 		default:
 			throw new Error(`Invalid content type: ${contentType}`);
