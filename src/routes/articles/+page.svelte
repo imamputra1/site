@@ -52,7 +52,7 @@
 
 					<p class="line-clamp-4 flex-1 text-sm">{article.description}</p>
 					<div class="flex flex-wrap items-center justify-between gap-2 text-sm">
-						<p>Published on {article.publishedDate}</p>
+						<p>Published on {article.publishedDate} • Oleh {(article.authors ?? ['Imam Putra']).join(' & ')}</p>
 						<a
 							onclick={() => trigger()}
 							href={`/articles/${article.slug.toLowerCase()}`}

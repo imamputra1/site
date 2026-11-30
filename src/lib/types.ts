@@ -32,6 +32,7 @@ export interface Article {
   format?: string;
   tags?: string[];
   readingTime?: number;
+  authors?: string[];
 }
 
 export interface ContentMeta {
@@ -44,6 +45,7 @@ export interface ContentMeta {
   subtopic: string;
   format: string;
   tags: string[];
+  authors: string[];
   readingTime: number;
   year: number;
   poster?: string;

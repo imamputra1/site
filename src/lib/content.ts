@@ -11,6 +11,8 @@ function normalize(
   const topic = (meta.topic as string) ?? 'sosial-humaniora';
   const rawSub = (meta.subtopic as string) ?? '';
   const subtopic = rawSub && isValidPair(topic, rawSub) ? rawSub : '';
+  const rawA = (meta.authors ?? meta.author ?? ['Imam Putra']);
+  const authors = Array.isArray(rawA) ? rawA.map(String) : [String(rawA)];
   const tags = ((meta.tags as string[]) ?? []).map((x) => normalizeTag(String(x))).filter(Boolean);
   return {
     slug,
@@ -22,6 +24,7 @@ function normalize(
     subtopic,
     format: (meta.format as string) ?? 'penjelas',
     tags,
+    authors,
     readingTime: (meta.readingTime as number) ?? 0,
     year,
     poster: (meta.poster as string) ?? undefined

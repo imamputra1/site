@@ -3,7 +3,13 @@ title: "Kalau Badak Dipindah Atas Nama Keamanan, Sebenarnya Siapa yang Sedang Di
 slug: badak-dipindah-atas-nama-keamanan
 description: "Esai investigatif mengkritik wacana pemindahan badak Jawa: apakah demi keamanan spesies, atau keamanan lahan untuk ekspansi tambang? Transparansi peta konsesi jadi uji nyata."
 publishedDate: November 30, 2026
-poster: /articles/badak-dipindah-atas-nama-keamanan/cover.jpg
+poster: /articles/badak-img/rheaholdstock-rhino-8762188_1920.jpg
+topic: sains
+subtopic: lingkungan-ekologi
+format: investigasi
+type: article
+authors: ["Imam Putra"]
+tags: [badak-jawa, konservasi, kebijakan-publik, tambang, korporasi]
 ---
 
 Di tambang rakyat dekat Ujung Kulon, seorang penambang mengayak tanah di dalam gelondong. Tangannya hitam, airnya keruh. Merkuri di dalamnya menangkap emas , kadarnya kecil, tapi cukup. Cukup untuk membuat dia datang lagi besok pagi.
@@ -116,4 +122,4 @@ Kembali ke tambang rakyat itu. Penambang masih mengayak, badak masih di Ujung Ku
 
 ---
 
-**Kredit Gambar:** Ilustrasi AI (placeholder). Batas TNUK, konsesi tambang emas, habitat badak. Sumber: AI-generated, lisensi bebas pakai untuk konten editorial.
+**Kredit Gambar:** https://pixabay.com/photos/rhino-rhinoceros-8762188/

@@ -18,7 +18,7 @@
 	<p
 		class="absolute bottom-2 left-1/2 w-full -translate-x-1/2 text-center text-sm opacity-100 transition-opacity duration-500 group-hover:opacity-0 lg:text-base"
 	>
-		Published on {data.meta.publishedDate}
+		Published on {data.meta.publishedDate} • Oleh {(data.meta.authors ?? ['Imam Putra']).join(' & ')}
 	</p>
 	<div
 		aria-hidden="true"
