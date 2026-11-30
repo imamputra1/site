@@ -12,114 +12,107 @@ authors: ["Imam Putra"]
 tags: [badak-jawa, konservasi, kebijakan-publik, tambang, korporasi]
 ---
 
-Di tambang rakyat dekat Ujung Kulon, seorang penambang mengayak tanah di dalam gelondong. Tangannya hitam, airnya keruh. Merkuri di dalamnya menangkap emas , kadarnya kecil, tapi cukup. Cukup untuk membuat dia datang lagi besok pagi.
 
-Ratusan kilometer ke barat, di Ujung Kulon, Banten, populasi badak jawa tidak tahu apa-apa soal gelondong, merkuri, atau peta tambang. Mereka hanya makan pucuk, mandi kubangan, dan berjalan di semenanjung yang sama sejak dulu.
+Di Desa Mangkualam, Kecamatan Cimanggu, Pandeglang, ada tambang emas rakyat. Skalanya kecil. Tambang macam itu umumnya digarap dengan alat sederhana, dan hasil yang sedikit pun cukup untuk membuat orang kembali lagi besok pagi.
 
-Dua tempat itu tidak pernah ketemu. Tapi wacana yang menghubungkan mereka sudah ketemu: apa yang ada di bawah tanah lebih berharga daripada apa yang ada di atas tanah, sampai yang di atas tanah diminta pindah.
+Tidak jauh dari desa itu, di Semenanjung Ujung Kulon, badak jawa makan pucuk, berkubang, dan berjalan di jalur yang sama sejak lama. Seluruh populasi liar spesies ini di dunia hidup di sana. Angkanya beda-beda tergantung media: ada yang menulis sekitar 50 ekor, ada yang 80.
 
-Pemerintah bilang badak harus pindah karena tsunami dan inbreeding. WALHI bilang buka dulu peta tambang emas di perbatasan Ujung Kulon. Di tengahnya, ada badak yang tidak bisa memilih, dan ada emas yang tidak bisa bicara. Pertanyaannya bukan apakah badak harus pindah, tapi siapa yang diuntungkan kalau dia pindah.
+Dua tempat itu tidak pernah bertemu. Tapi pada 12 November 2026, dalam taklimat media di sela COP31 di Antalya, Turki, Hashim Djojohadikusumo menyebut badak jawa bisa punah kalau tsunami menghantam Ujung Kulon, lalu melempar gagasan memindahkan sebagian badak ke Taman Nasional Alas Purwo di Banyuwangi. Hashim adalah Utusan Khusus Presiden Bidang Iklim dan Energi, adik kandung Presiden Prabowo Subianto, sekaligus pemilik Arsari Group yang punya bisnis tambang.
 
-## Satu populasi, satu bencana, satu darah
+Sejak hari itu, orang ramai bertanya soal badak dan emas. Saya mau menyempitkan pertanyaannya, supaya adil dan supaya bisa diperiksa.
 
-Semua badak jawa liar yang tersisa di dunia hanya di satu tempat: Semenanjung Ujung Kulon. Tidak ada di tempat lain. Populasinya kecil, terisolasi, dan itu membuat satu bencana bisa menghapus satu spesies.
+Saya tidak akan menuduh Hashim mengincar emas Ujung Kulon. Sepanjang yang bisa saya telusuri, tidak ada bukti yang menghubungkan perusahaannya dengan konsesi di sana, dan tidak ada bukti ada tambang di dalam taman nasional. Yang ada lebih mendasar: seorang pengusaha tambang memegang jabatan negara, mengangkat gagasan yang menyentuh satu-satunya rumah badak jawa liar, sekitar sembilan bulan setelah pemerintah menetapkan peta wilayah tambang di sekeliling kawasan itu. Publik tidak punya cara memeriksa di titik mana kepentingan bisnisnya berhenti dan jabatannya mulai. Itu soal konflik kepentingan, dan konflik kepentingan tidak butuh niat jahat untuk jadi berbahaya.
 
-Angka populasi beredar di berita simpang siur. Dokumen resmi belum dibuka. Yang jelas: jumlahnya sangat kecil. Satu bencana di Ujung Kulon , satu spesies hilang.
+## Apa yang diucapkan di Antalya, dan siapa yang mengucapkannya
 
-Ancamannya nyata. Ujung Kulon dekat Selat Sunda dan Gunung Anak Krakatau. Tsunami sudah pernah menunjukkan bagaimana longsoran gunung bisa jadi gelombang. Pemerintah tidak mengarang ancaman ini.
+Menurut pemberitaan, Hashim bilang tsunami akibat gempa atau letusan gunung bisa memusnahkan badak jawa, karena itu muncul gagasan memindahkan sebagian ke Alas Purwo. Ia juga menyebut ada pihak internasional yang tertarik, dan bahwa donatur mungkin mau membiayai karena urusan ini butuh dana.
 
-Ancaman kedua lebih sunyi: inbreeding. Kajian genetika: tingkat perkawinan sedarah tinggi. Ini bottleneck , populasi terlalu kecil, terlalu lama terisolasi, kehilangan keragaman genetik. Anak lahir dari orang tua yang bersaudara. Gen menyempit, daya tahan turun.
+Tiga hari kemudian, Kementerian Kehutanan menegaskan pemindahan itu belum jadi keputusan resmi. Pada 19 November, Menteri Kehutanan Raja Juli Antoni membantah bahwa ide itu berasal dari Hashim. Menurutnya wacana translokasi sudah muncul dari kajian ilmiah sejak 1980-an. Ia menyebut tudingan bahwa Hashim perusak habitat badak tidak masuk akal, dan memuji Hashim sebagai pengusaha yang peduli satwa liar.
 
-Ini bukan soal badak yang lemah. Ini soal spesies yang sudah dipaksa hidup di satu titik terlalu lama.
+Menteri benar di satu hal: gagasan habitat kedua bukan barang baru. Ilmuwan sudah lama membahas populasi kedua, dan ancaman Gunung Anak Krakatau tidak dikarang siapa-siapa. Tapi itu bukan yang dipersoalkan. Yang dipersoalkan ada dua.
 
-Wacana habitat kedua sudah dikaji sejak lama. Konsepnya bukan pindah semua badak. Konsepnya second wild population: satu di Ujung Kulon, satu lagi di tempat lain, supaya kalau satu kena bencana, yang lain masih hidup.
+Pertama, urutannya. Gagasan yang menyangkut satwa paling langka di Indonesia diumumkan lebih dulu dari forum internasional oleh seorang utusan presiden. Baru sesudahnya kementerian teknis menjelaskan bahwa belum ada keputusan. Pemerintah yang rapi biasanya berjalan sebaliknya.
 
-Secara teori, masuk akal. Secara ekologi, belum tentu.
+Kedua, mandatnya. WALHI mengingatkan bahwa Hashim menjabat Ketua Satgas Inovasi Pembiayaan dan Pengelolaan Taman Nasional, yang tugasnya mencari dan mengoptimalkan pendanaan. Pemindahan satwa punya aturan sendiri, dan WALHI menunjuk Permen LHK Nomor 17 Tahun 2024 tentang Penyelamatan Jenis Satwa sebagai rujukannya. Pujian menteri kepada Hashim adalah rekomendasi karakter. Itu bukan jawaban atas pertanyaan prosedur.
 
-## Emas di bawah, badak di atas
+Penolakan datang dari WALHI, Greenpeace, Jatam, Gubernur Banten Andra Soni, dan mahasiswa. Menteri HAM Natalius Pigai, yang duduk di kabinet yang sama, mengaku curiga. Untuk adilnya: WALHI sendiri mengakui belum punya kajian khusus yang membuktikan hubungan antara wacana pemindahan dan kepentingan tambang emas. Kecurigaan itu masih hipotesis.
 
-Di tambang rakyat dekat Ujung Kulon, emas ditambang rakyat kecil. Di Ujung Kulon, emas diduga ada di perbatasan.
+## Peta yang mengepung, izin yang (katanya) belum ada
 
-WALHI menduga ada kepentingan ekspansi tambang emas di perbatasan Taman Nasional Ujung Kulon. Perusahaan yang berbatasan langsung dengan taman nasional ; anak usaha BUMN tambang, menurut laporan yang beredar ; punya konsesi yang luasnya simpang siur di berita. Dokumen resminya belum dibuka ke publik. Dokumen resminya belum dibuka ke publik. Jadi tidak bisa dipastikan dari berita saja.
+Di sini draf awal esai ini perlu dikoreksi, karena dokumennya ternyata sudah ada. Pada Februari 2026 terbit Keputusan Menteri ESDM Nomor 65.K/MB.01/MEM.B/2026. Menurut Jatam, keputusan itu menetapkan hampir seluruh daratan dan perairan Provinsi Banten sebagai Wilayah Usaha Pertambangan (WUP). Kementerian ESDM menjawab bahwa kawasan taman nasional tidak ditetapkan sebagai wilayah pertambangan, WUP yang disorot ada di perairan sekitarnya, dan sampai kini tidak ada izin tambang yang dikeluarkan. ESDM juga menyebut penetapan itu bermula dari usulan Pemerintah Provinsi Banten.
 
-Menteri ESDM mengakui ada potensi emas di sekitar Ujung Kulon, tapi menegaskan tidak akan terbitkan izin usaha pertambangan di dalam taman nasional. ESDM sendiri bilang belum punya data potensi di dalam taman nasional. Badan Geologi belum pernah eksplorasi di kawasan konservasi itu.
+Soal emas, jawabannya lebih membumi dari gosip di media sosial. Kepala Badan Geologi Lana Saria bilang lembaganya tidak punya data potensi emas di Taman Nasional Ujung Kulon karena tidak pernah studi di sana. Klaim viral bahwa cadangan emas di bawah taman nasional mendekati Freeport tidak bertumpu pada data yang bisa diperiksa. Tambang emas terdekat, Cibaliung milik PT Cibaliung Sumberdaya, anak usaha Antam, ada di luar taman nasional. Tambang seluas 1.340 hektare itu beroperasi sejak 2010 sampai Mei 2022, sudah masuk fase pascatambang, dan Antam membantah akan membukanya lagi. Menteri Kehutanan sendiri berjanji tidak akan menerbitkan persetujuan penggunaan kawasan hutan untuk tambang di Ujung Kulon.
 
-Jadi, sampai sekarang, tidak ada bukti tambang di dalam taman nasional. Yang ada adalah tambang di luar, yang sudah lama, dan peta wilayah pertambangan yang belum dibuka.
+Jadi, sejauh ini: tidak ada tambang di dalam taman nasional. Titik.
 
-Di sinilah ekonomi masuk. Emas punya harga pasar yang jelas. Badak tidak punya harga. Badak punya existence value:nilai karena dia ada. Punya option value:nilai karena dia mungkin berguna di masa depan. Punya bequest value:nilai karena kita ingin anak cucu masih bisa melihatnya. Tiga nilai itu tidak bisa dihitung di spreadsheet APBN.
+Tapi "belum ada izin" bukan jawaban yang menenangkan, dan di sini kritik Jatam patut didengar. Menurut mereka WUP adalah instrumen hulu, tahap hukum awal yang membuka jalan bagi izin usaha pertambangan di kemudian hari. Di koridor timur laut taman nasional, kata Jatam, sudah ada izin andesit seluas 84,7 hektare dan batu gamping 22,7 hektare. Di sisi laut ada cekungan migas yang pernah dibor: sumur Cula-1, pada 2016, mencapai 2.399 meter dan tidak menemukan hidrokarbon. Gambarannya, menurut Jatam, adalah taman nasional yang berdiri sebagai enklave dikelilingi zona ekstraktif.
 
-Dalam hitungan negara, emas selalu menang. Emas dihitung per gram. Badak tidak bisa dihitung per ekor tanpa membuat kita merasa tidak enak.
+Pemerintah membantah tafsir itu. Tapi pertanyaan yang tersisa tetap sederhana: kalau tidak ada rencana apa pun, mengapa wilayah di sekeliling satu-satunya rumah badak jawa perlu masuk peta?
 
-Di tambang rakyat dekat Ujung Kulon, penambang tahu hitungan itu di level mikro. Emas kadar kecil tetap ditambang karena tidak ada pilihan lain. Di perbatasan Ujung Kulon, korporasi tahu hitungan itu di level makro. Ribuan hektare konsesi tetap diurus karena di bawahnya ada yang bisa dihitung.
+## Seorang pengusaha tambang di kursi pemerintah
 
-## Keamanan sebagai kata sakti
+Hashim pendiri Arsari Group. Lewat PT Arsari Tambang, yang berdiri 2011, grup ini menjalankan bisnis timah di Bangka Belitung dari hulu sampai hilir. Bisnis.com mencatat pada Oktober 2025 bahwa Arsari Tambang sedang menjajaki ekspansi ke nikel, bauksit, kalium, dan fosfat, dan bahwa Hashim menjabat komisaris utamanya.
 
-Di kebijakan publik, ada konsep sekuritisasi. Begitu sesuatu disebut ancaman keamanan, debat normal bisa dilompati. Tidak perlu tanya data lengkap, tidak perlu tanya siapa yang setuju. Yang penting aman , di wacana badak, kata keamanan dipakai untuk dua hal yang berlawanan.
+Emas juga pernah masuk radar. Pada November 2024, Baru Gold Corp mengumumkan nota kesepahaman dengan Arsari Tambang untuk masuk sebagai investor di proyek emas Sangihe, Sulawesi Utara, dengan Hashim disebut akan menjadi presiden komisaris PT Tambang Mas Sangihe. Rencana itu batal pada Maret 2025, dan Hashim membantah keterlibatan saham 10 persen tersebut.
 
-Pertama, keamanan badak dari tsunami. Kedua, keamanan lahan dari gangguan konservasi. Kalau badak dipindah atas nama keamanan ; siapa yang jadi aman? Badaknya, atau lahannya?
+Saya sebut semua ini bukan untuk bilang Hashim bermain emas di Banten. Saya sebut karena gambarannya jelas: seorang pengusaha tambang yang aktif memperluas portofolio, termasuk menjajaki emas, duduk di jabatan yang berurusan dengan pendanaan taman nasional serta iklim dan energi. Dari dua sisi yang sama, ia bisa bicara tentang badak sekaligus punya kepentingan di sektor yang peta konsesinya mengelilingi rumah badak.
 
-Pertanyaan ini filosofis, tapi konsekuensinya sangat praktis. Kalau yang diamankan adalah badak, maka kajian pakan, air, kubangan, dan ruang jelajah di habitat tujuan harus selesai dulu. Sampai sekarang, kajian itu belum selesai. Pakar dari universitas negeri mengingatkan risiko ekologis dan medisnya belum memadai. Habitat tujuan itu habitat banteng, bukan badak. Badak itu browser, makan pucuk dan daun muda. Banteng dan rusa di padang penggembalaan sudah makan tumbuhan bawah yang sama di musim kering. Kalau badak datang, dia jadi pendatang di rumah orang.
+Dalam tata kelola yang sehat, situasi begini punya jawaban baku: pengungkapan kepentingan, pengunduran diri dari pembahasan yang bersinggungan, dan catatan siapa yang memutuskan seseorang boleh mengumumkan sebuah kebijakan. Sampai tulisan ini selesai, saya tidak menemukan tanggapan langsung Hashim atas tudingan tambang itu, dan tidak menemukan satu pun mekanisme semacam itu yang dijelaskan ke publik.
 
-Kalau yang diamankan adalah lahan, maka peta yang harus dibuka dulu. Kepmen ESDM tentang wilayah pertambangan provinsi Banten dan peta lampirannya. Tanpa peta itu, publik disuruh percaya soal tsunami dan inbreeding, tapi tidak boleh melihat peta tambang.
+## Rantai insentif, tanpa perlu menuduh niat
 
-Pemerintah lewat badan otoritas menegaskan belum ada keputusan maupun dokumen rencana teknis pemindahan. Itu kabar baik. Masih ada waktu untuk membuka peta dan kajian pakan secara bersamaan.
+Mari bedah mekanismenya, bukan isi hati orang. Rantai ini bisa bekerja bahkan kalau semua pihak niatnya baik.
 
-Tapi waktu itu tidak lama. Wacana sudah dilempar di forum internasional. Penolakan sudah datang dari DPR, dari Gubernur Jawa Barat, dari ilmuwan. Kecurigaan sudah terlanjur menyebar: apakah ini soal badak, atau soal emas?
+Nilai sebuah konsesi bergantung pada kepastian hukum. Status konservasi di dekatnya adalah salah satu hambatan, dan kalau hambatan melemah, nilai naik. Itu logika dasar industri.
 
-## Rantai insentif: bagaimana korporasi dan elit politik untung
+Hipotesis lama saya, bahwa badak pindah lalu status kawasan berubah, ternyata lemah secara hukum. Memindahkan badak tidak otomatis mengubah status Ujung Kulon, yang sejak 1991 adalah taman nasional sekaligus Situs Warisan Dunia UNESCO. Jalan pintasnya tidak ada.
 
-Mari bedah mekanismenya, bukan niat jahat orang. Rantai insentif ini bekerja bahkan kalau semua orang niat baik.
+Tapi ada jalur yang lebih halus, dan itulah kekhawatiran Jatam. Selama ini argumen terkuat untuk melindungi kawasan penyangga adalah kenyataan bahwa Ujung Kulon rumah terakhir badak jawa. Kalau narasi "ada rumah kedua" sudah beredar, argumen itu melemah secara politik, walau tidak secara hukum. Mitigasi bencana bisa dipakai sebagai pembenaran melonggarkan batas konservasi. Ini hipotesis yang perlu diuji, bukan fakta.
 
-Pertama, konsesi tambang punya nilai. Nilai itu tergantung kepastian: apakah izin diperpanjang, apakah wilayah bisa diperluas, apakah ada hambatan konservasi. Kalau ada hambatan, nilai turun. Kalau hambatan hilang, nilai naik.
+Pengujiannya butuh hal konkret. Siapa donor dan investor yang disebut Hashim tertarik membiayai pemindahan? Siapa yang akan menjalankan proyeknya? Apakah ada pihak dengan kepentingan ekstraktif di antara mereka? Pertanyaan itu tidak menuduh siapa pun. Pertanyaan itu menunggu jawaban.
 
-Kedua: pemindahan badak bisa hapus hambatan. Badak pindah , status konservasi berubah. Status berubah , jalan buka untuk izin baru atau perluasan , bukan klaim. Hipotesis investigatif: buka peta, uji rantai ini.
+## Badaknya sendiri, yang paling jarang ditanya
 
-Ketiga: sponsor politik. Korporasi besar punya hubungan ke elit politik , donasi kampanye, yayasan, proyek bersama. Proyek untungkan korporasi, untungkan elite , insentif nyambung. Badak jadi alasan, emas jadi tujuan.
+Di tengah semua ini, badak jawa jadi bahan perdebatan yang jarang ditanyai kabarnya.
 
-Ini bukan fitnah , ini kerangka analisis. Yang perlu dibuka: peta konsesi, status izin, Kepmen ESDM, dan siapa saja yang terlibat dalam rantai keputusan. Kalau semuanya transparan, kecurigaan hilang. Kalau tidak, kecurigaan tumbuh.
+Pada November 2025, seekor badak bernama Musofa mati dua sampai tiga hari setelah dipindahkan dari Gardu Buruk ke Javan Rhino Study and Conservation Area, yang masih di dalam Taman Nasional Ujung Kulon. Perpindahan jarak dekat, di dalam kawasan yang sama, sudah berujung begitu. Alas Purwo adalah rumah banteng jawa dan macan tutul jawa, dan menurut WALHI karakter ekologinya berbeda dengan Ujung Kulon.
 
-## Dampak ekologis: pemindahan bukan pindah kandang
+Seorang pakar yang dikutip Republika mengingatkan bahwa hewan yang tampak sehat setelah dipindahkan bisa baru menunjukkan stres kronis berbulan-bulan atau bertahun-tahun kemudian, misalnya lewat turunnya angka kelahiran. Greenpeace Indonesia bahkan menilai pemindahan ini berisiko mempercepat kepunahan. Dan letusan Krakatau 1883 tidak memusnahkan badak jawa di Ujung Kulon, fakta yang diangkat WALHI untuk mempertanyakan alasan bencana yang dijadikan dalih.
 
-Pemindahan badak bukan sekadar pindah kandang. Ini pindah ekosistem: badak jawa adaptif. Dia bisa hidup di berbagai habitat. Tapi adaptasi butuh waktu. Di habitat baru, dia belajar makan pakan baru, cari kubangan baru. Hindari predator; kalau ada. Hadapi patogen yang belum pernah dia kenal , stres translokasi nyata. Badak ditangkap, diangkut, dilepas , stres fisiologis. Kortisol naik, imunitas turun. Habitat tujuan tak ideal , mortalitas tinggi.
+Bukan berarti habitat kedua mustahil. Artinya syaratnya berat: kajian pakan, air, kubangan, dan ruang jelajah yang selesai dan diterbitkan sebelum satu badak pun dipindahkan.
 
-Sejarah translokasi badak jawa tidak mulus. Ada catatan kegagalan: badak mati setelah dipindah. Bukan niat jahat , ekologi rumit. Habitat tujuan butuh pakan, air, kubangan, ruang jelajah. Tak ada , badak mati perlahan.
+## Apa yang harus dibuka sebelum lanjut
 
-Kedua: fragmentasi populasi. Populasi kedua gagal , total turun. Berhasil tapi terisolasi , dua hambatan genetik terpisah. Butuh koridor atau translokasi berkala untuk aliran gen. Mahal dan rumit.
+Pemerintah bilang belum ada keputusan. Itu ruang untuk transparansi, dan ruang itu tidak lama. Lima hal ini bisa dibuka sekarang:
 
-## Enemy Release Hypothesis: kerangka yang perlu diuji
+1. Dasar teknis dan usulan di balik penetapan WUP di sekitar Ujung Kulon. ESDM bilang bermula dari Pemprov Banten, jadi salinan usulan dan peta lampiran Kepmen 65 bisa dibuka.
+2. Pengungkapan kepentingan Hashim di perusahaan tambang, apakah ia menarik diri dari pembahasan yang bersinggungan dengan kawasan konservasi dan energi, dan siapa yang memutuskan ia mengumumkan gagasan ini di COP31.
+3. Kajian ilmiah yang disebut Menhut dari tahun 1980-an, bersama kajian kelayakan Alas Purwo, yang dipublikasikan agar bisa dikritik ilmuwan.
+4. Evaluasi kematian Musofa dan pelajarannya untuk rencana translokasi mana pun.
+5. Skema pendanaan: siapa donor dan investor yang disebut tertarik, dan apa kepentingan mereka.
 
-Ada kerangka ilmiah yang relevan: Enemy Release Hypothesis (ERH). ERH bilang spesies yang pindah ke habitat baru bisa meledak populasinya karena lepas dari musuh alami:predator, parasit, patogen, kompetitor:di habitat lama.
+Kalau semuanya dibuka dan jawabannya bersih, kecurigaan hilang dengan sendirinya. Kalau tidak, kecurigaan akan terus tumbuh, dan itu urusan pemerintah yang memilih diam.
 
-Untuk badak jawa, ERH harus diterapkan hati-hati, dua arah.
-
-Satu, di habitat baru, badak lepas dari parasit dan patogen lama. Tapi dia juga ketemu patogen baru ; yang dia tidak punya imun. Hasilnya dua: meledak, atau mati.
-
-Dua: di habitat baru, badak ganggu keseimbangan. Makan pakan sama spesies lain. Pakai kubangan sama. Bisa jadi kompetitor baru. Kalau ERH berlaku, risiko yang perlu diuji sebelum pindah: habitat tujuan punya musuh alami yang jaga populasi badak? Badak bawa patogen baru? Badak jadi spesies invasif di sana?
-
-Jangan campur ERH dengan hipotesis lain. Novel Weapons: spesies baru bawa senjata kimia/biologis, spesies lokal kalah. Biotic Resistance: komunitas lokal tahan invasi lewat keanekaragaman. ERH beda , fokus: lepasnya musuh alami, bukan senjata baru atau perlawanan komunitas.
-
-Untuk badak jawa, ERH jadi kerangka hipotesis: kalau ERH berlaku, uji sebelum pindah , keseimbangan musuh alami, patogen, kompetisi di habitat tujuan. Uji dulu, baru pindah.
-
-## Penutup: apa yang harus dibuka sebelum lanjut
-
-Pemerintah bilang belum ada keputusan. Itu ruang untuk transparansi.
-
-Yang harus dibuka sebelum pemindahan dilanjutkan:
-
-Peta konsesi tambang emas di perbatasan Ujung Kulon. Bukan peta berita , peta resmi ESDM. Batas jelas: wilayah pertambangan, izin usaha, pascatambang.
-
-Kepmen ESDM wilayah pertambangan Banten. Isi lengkap, tanggal, peta lampiran. Publik berhak tahu.
-
-Kajian pakan, air, kubangan, ruang jelajah di habitat tujuan. Bukan kajian cepat. Kajian serius, dipublikasikan, bisa dikritik ilmuwan.
-
-Kajian risiko translokasi. Stres, mortalitas, adaptasi, kompetisi, patogen. Belajar dari kegagalan sebelumnya.
-
-Status izin dan rantai keputusan. Siapa terlibat, siapa untung, siapa rugi. Bukan fitnah , transparansi.
-
-Kalau semua itu dibuka, publik bisa nilai sendiri: apakah ini demi badak, atau demi emas. Kalau tidak dibuka, kecurigaan tumbuh. Dan kecurigaan, seperti emas, kalau tidak dibuka, akan terus dicurigai.
-
-Kembali ke tambang rakyat itu. Penambang masih mengayak, badak masih di Ujung Kulon. Yang pindah , baru wacananya.
+Di Mangkualam, penambang itu masih mengayak. Di Ujung Kulon, badak masih makan pucuk. Yang berpindah sejauh ini baru wacananya, dan pertanyaan siapa yang diuntungkan belum dijawab tuntas.
 
 ---
+
+## Sumber
+
+- [Bicara Pemindahan Badak Ujung Kulon, Kapasitas Hashim Dipertanyakan (Katadata)](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6afc4772839b1/bicara-pemindahan-badak-ujung-kulon-kapasitas-hashim-dipertanyakan)
+- [Menhut Bantah Hashim Dalang Ide Pindah Badak Jawa (Journalarta)](https://journalarta.com/news/2026/11/19/menhut-bantah-hashim-dalang-ide-pindah-badak-jawa/)
+- [Menilik Upaya Relokasi Badak di Benua Seberang (Tirto)](https://tirto.id/menilik-upaya-relokasi-badak-di-benua-seberang-idUU)
+- [Jatam: Batalkan Wilayah Usaha Pertambangan dan Blok Migas yang Kepung Ujung Kulon (Dunia Energi)](https://www.dunia-energi.com/jatam-batalkan-wilayah-usaha-pertambangan-dan-blok-migas-yang-kepung-ujung-kulon/)
+- [Kontroversi Pemindahan Badak Jawa dan Penetapan WUP Tambang di Sekitar TN Ujung Kulon (Kontan)](https://insight.kontan.co.id/news/kontroversi-pemindahan-badak-jawa-dan-penetapan-wup-tambang-di-sekitar-tn-ujung-kulon)
+- [Antam Bantah Bakal Buka Kembali Tambang Emas Cibaliung (Katadata)](https://katadata.co.id/berita/industri/6afd4ee8ec993/antam-bantah-bakal-buka-kembali-tambang-emas-cibaliung-dekat-ujung-kulon)
+- [Benarkah Ada Tambang Emas di Balik Wacana Pindah Badak Jawa? (Afu.id)](https://afu.id/ekonomi/benarkah-ada-tambang-emas-di-balik-wacana-pindah-badak-jawa-ini-faktanya)
+- [ESDM Tetapkan Perairan Ujung Kulon Jadi Wilayah Tambang, Badan Geologi: Kami Tidak Tahu Ada Emas (Afu.id)](https://afu.id/nasional/esdm-tetapkan-perairan-ujung-kulon-jadi-wilayah-tambang-sejak-februari-badan-geologi-kami-tidak-tahu-ada-emas)
+- [Walhi Curiga Pemindahan Badak Jawa dari Ujung Kulon demi Tambang Emas (RMOL)](https://rmol.id/read/2026/11/15/728407/walhi-curiga-pemindahan-badak-jawa-dari-ujung-kulon-demi-tambang-emas)
+- [Pakar: Pemindahan Bisa Picu Stres Kronis pada Badak Jawa (Republika)](https://news.republika.co.id/berita/ton9wc393/pakar-pemindahan-bisa-picu-stres-kronis-pada-badak-jawa)
+- [Manuver Perusahaan Hashim Djojohadikusumo Ekspansi Tambang (Bisnis.com)](https://ekonomi.bisnis.com/read/20251020/44/1921654/manuver-perusahaan-hashim-djojohadikusumo-ekspansi-tambang)
+- [Arsari Tambang Milik Hashim Caplok 10% Saham Tambang Mas Sangihe (Kontan)](https://industri.kontan.co.id/news/arsari-tambang-milik-hashim-djojohadikusumo-caplok-10-saham-tambang-mas-sangihe)
+- [Perusahaan Hashim Batal Caplok Saham Tambang Mas Sangihe (Bisnis.com)](https://ekonomi.bisnis.com/read/20250319/44/1862911/perusahaan-hashim-djojohadikusumo-batal-caplok-saham-tambang-mas-sangihe)
+- [Hashim Bantah Keterlibatan Saham 10% di Tambang Mas Sangihe (Kontan)](https://industri.kontan.co.id/news/hashim-djojohadikusumo-bantah-keterlibatan-saham-10-di-tambang-mas-sangihe-tms)
+- [Why the Bid to Save Indonesia's Last 50 Javan Rhinos Has Sparked Fierce Pushback (SCMP)](https://www.scmp.com/week-asia/health-environment/article/3374757/why-bid-save-indonesias-last-50-javan-rhinos-has-sparked-fierce-pushback)
 
 **Kredit Gambar:** https://pixabay.com/photos/rhino-rhinoceros-8762188/
