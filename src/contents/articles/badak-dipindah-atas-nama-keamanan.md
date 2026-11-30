@@ -1,5 +1,5 @@
 ---
-title: "JUDUL-BARU"
+title: "Kalau Badak Dipindah Atas Nama Keamanan, Sebenarnya Siapa yang Sedang Diamankan?"
 slug: badak-dipindah-atas-nama-keamanan
 description: "Esai investigatif mengkritik wacana pemindahan badak Jawa: apakah demi keamanan spesies, atau keamanan lahan untuk ekspansi tambang? Transparansi peta konsesi jadi uji nyata."
 publishedDate: November 30, 2026
