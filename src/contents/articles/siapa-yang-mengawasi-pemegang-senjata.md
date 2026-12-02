@@ -3,7 +3,7 @@ title: "Siapa yang Mengawasi Pemegang Senjata: Menguji Legitimasi Kepolisian dar
 slug: "siapa-yang-mengawasi-pemegang-senjata"
 description: "Esai filosofis-konstitusional yang menguji legitimasi institusi kepolisian melalui kontrak sosial, putusan Mahkamah Konstitusi, dan satu dasawarsa catatan impunitas di Yogyakarta."
 publishedDate: "2025-12-03"
-poster: "/articles/siapa-yang-mengawasi-pemegang-senjata/cover.jpg"
+poster: "/articles/polisi/cover.jpg"
 topic: sosial-politik
 subtopic: hak-asasi-manusia
 format: esai-investigatif
@@ -109,8 +109,3 @@ Warga menyerahkan hak memakai kekerasan dengan satu syarat: hukum berlaku sama b
 * **Institute for Criminal Justice Reform / ICJR (2025):** Kajian kelembagaan mengenai keterbatasan kewenangan Kompolnas dan konflik kepentingan pemeriksaan internal Propam.
 * **Yayasan Lembaga Bantuan Hukum Indonesia / YLBHI (2025) & Hukumonline:** Data pemantauan 154 kasus kriminalisasi dengan 1.097 korban (2019–Mei 2025) serta 46 kasus penyiksaan dengan 294 korban (2022–2023).
 * **Aliansi Jurnalis Independen / AJI Indonesia (2025):** Laporan Tahunan Kekerasan terhadap Jurnalis (60 kasus pada 2022, 73 kasus pada 2024, dan 89 kasus pada 2025, termasuk 21 kasus di Jawa Tengah dan DIY).
-
-
----
-
-**Kredit Gambar:** Ilustrasi AI dibuat untuk keperluan editorial artikel ini.
