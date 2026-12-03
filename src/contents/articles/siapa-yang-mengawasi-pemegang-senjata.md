@@ -2,7 +2,7 @@
 title: "Siapa yang Mengawasi Pemegang Senjata: Menguji Legitimasi Kepolisian dari Kontrak Sosial hingga Impunitas"
 slug: "siapa-yang-mengawasi-pemegang-senjata"
 description: "Esai filosofis-konstitusional yang menguji legitimasi institusi kepolisian melalui kontrak sosial, putusan Mahkamah Konstitusi, dan satu dasawarsa catatan impunitas di Yogyakarta."
-publishedDate: "2025-12-03"
+publishedDate: "2026-12-03"
 poster: "/articles/polisi/cover.jpg"
 topic: sosial-politik
 subtopic: hak-asasi-manusia
